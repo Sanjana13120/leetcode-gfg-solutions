@@ -8,8 +8,8 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | Platform | Total Solved | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- |
 | LeetCode | 3 | 0 | 2 | 1 |
-| GeeksforGeeks | 1 | 0 | 1 | 0 |
-| **Total** | **4** | **0** | **3** | **1** |
+| GeeksforGeeks | 2 | 1 | 1 | 0 |
+| **Total** | **5** | **1** | **3** | **1** |
 
 ## Solved Problems
 
@@ -18,5 +18,6 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 1 | [1111. Maximum Nesting Depth of Two Valid Parentheses Strings](https://leetcode.com/problems/maximum-nesting-depth-of-two-valid-parentheses-strings/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/1111_MaximumNestingDepthOfTwoValidParenthesesStrings.py) |
 | 2 | [22. Generate Parentheses](https://leetcode.com/problems/generate-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/22_GenerateParentheses.py) |
 | 3 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
-| 4 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
+| 4 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
+| 5 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
 <!-- COMMITDSA_END -->
