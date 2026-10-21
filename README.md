@@ -7,9 +7,9 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 | Platform | Total Solved | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- |
-| LeetCode | 20 | 7 | 11 | 2 |
+| LeetCode | 21 | 7 | 12 | 2 |
 | GeeksforGeeks | 2 | 1 | 1 | 0 |
-| **Total** | **22** | **8** | **12** | **2** |
+| **Total** | **23** | **8** | **13** | **2** |
 
 ## Solved Problems
 
@@ -29,12 +29,13 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 12 | [3551. Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3551_MinimumSwapsToSortByDigitSum.py) |
 | 13 | [3723. Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3723_MaximizeSumOfSquaresOfDigits.py) |
 | 14 | [3727. Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3727_MaximumAlternatingSumOfSquares.py) |
-| 15 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/678_ValidParenthesisString.py) |
-| 16 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/739_DailyTemperatures.py) |
-| 17 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
-| 18 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
-| 19 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
-| 20 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
-| 21 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
-| 22 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
+| 15 | [3863. Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3863_MinimumOperationsToSortAString.py) |
+| 16 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/678_ValidParenthesisString.py) |
+| 17 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/739_DailyTemperatures.py) |
+| 18 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
+| 19 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
+| 20 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
+| 21 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
+| 22 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
+| 23 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
 <!-- COMMITDSA_END -->
