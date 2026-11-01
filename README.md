@@ -7,9 +7,9 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 | Platform | Total Solved | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- |
-| LeetCode | 32 | 10 | 20 | 2 |
+| LeetCode | 33 | 10 | 21 | 2 |
 | GeeksforGeeks | 5 | 3 | 2 | 0 |
-| **Total** | **37** | **13** | **22** | **2** |
+| **Total** | **38** | **13** | **23** | **2** |
 
 ## Solved Problems
 
@@ -39,17 +39,18 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 22 | [3882. Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3882_MinimumXORPathInAGrid.py) |
 | 23 | [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3942_MinimumOperationsToSortAPermutation.py) |
 | 24 | [3970. Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3970_ShortestPathWithAtMostKConsecutiveIdenticalCharacters.py) |
-| 25 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/48_RotateImage.py) |
-| 26 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/57_InsertInterval.py) |
-| 27 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/678_ValidParenthesisString.py) |
-| 28 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/739_DailyTemperatures.py) |
-| 29 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
-| 30 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
-| 31 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
-| 32 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
-| 33 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
-| 34 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
-| 35 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
-| 36 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
-| 37 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
+| 25 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/453_MinimumMovesToEqualArrayElements.py) |
+| 26 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/48_RotateImage.py) |
+| 27 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/57_InsertInterval.py) |
+| 28 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/678_ValidParenthesisString.py) |
+| 29 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/739_DailyTemperatures.py) |
+| 30 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
+| 31 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
+| 32 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
+| 33 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
+| 34 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
+| 35 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
+| 36 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
+| 37 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
+| 38 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
 <!-- COMMITDSA_END -->
