@@ -4,8 +4,71 @@ Platform     : LeetCode
 Difficulty   : Easy
 """
 
+import bisect
 class Solution:
     def findTheDistanceValue(self, arr1: list[int], arr2: list[int], d: int) -> int:
+
+        # optimal
+
+        arr2.sort()
+        count = 0
+
+        for num1 in arr1:
+            lower = num1 - d
+            upper = num1 + d
+
+            idx = bisect.bisect_left(arr2, lower)
+
+            if idx == len(arr2) or arr2[idx] > upper:
+                count += 1
+
+        return count
+
+        
+
+
+"""
+goal- return the distance value between the two arrays.
+
+Distance condition:
+For every arr1[i], there should NOT exist any arr2[j] such that abs(arr1[i] - arr2[j]) <= d
+
+Approach: Sorting + Binary Search
+1. Sort arr2so we can apply binary search.
+2. Initialize count = 0
+3. Traverse arr1: For each element num1, calculate the valid range:
+    lower = num1 - d
+    upper = num1 + d
+4. Apply Binary Search. Use bisect_left(arr2, lower) to find the index of the first element greater than or equal to lower.
+5. Check the result
+    If idx == len(arr2), no element exists at or above the lower boundary.
+    If arr2[idx] > upper, no element exists within the range.
+    In either case, increment count.
+6. Return count.
+
+TC: O(mlogm+nlogm)
+SC: O(m) 
+
+
+------------------------------------------------------------------------------------------------------------------
+Approach: Brute force
+
+tc: O(n*m)
+sc: O(1)
+
+n=len of arr1
+m=len of arr2
+
+1. Initialize count = 0.
+2. Traverse each element in arr1.
+3. Initialize isValid = True.
+4. Compare the current element with every element in arr2.
+5. If abs(i - j) <= d:
+   - Set isValid = False.
+   - Break the inner loop.
+6. If isValid is True, increment count.
+7. Return count.
+
         count = 0
 
         for i in arr1:
@@ -21,29 +84,7 @@ class Solution:
         return count
 
 
-"""
-tc: O(n*m)
-sc: O(1)
 
-n=len of arr1
-m=len of arr2
-
-goal- return the distance value between the two arrays.
-
-Distance condition:
-For every arr1[i], there should NOT exist any arr2[j] such that abs(arr1[i] - arr2[j]) <= 
-
-Approach: Brute force
-
-1. Initialize count = 0.
-2. Traverse each element in arr1.
-3. Initialize isValid = True.
-4. Compare the current element with every element in arr2.
-5. If abs(i - j) <= d:
-   - Set isValid = False.
-   - Break the inner loop.
-6. If isValid is True, increment count.
-7. Return count.
 
 Input: arr1 = [4,5,8], arr2 = [10,9,1,8], d = 2
 
