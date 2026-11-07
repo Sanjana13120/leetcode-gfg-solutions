@@ -8,8 +8,8 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | Platform | Total Solved | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- |
 | LeetCode | 40 | 12 | 26 | 2 |
-| GeeksforGeeks | 5 | 3 | 2 | 0 |
-| **Total** | **45** | **15** | **28** | **2** |
+| GeeksforGeeks | 6 | 4 | 2 | 0 |
+| **Total** | **46** | **16** | **28** | **2** |
 
 ## Solved Problems
 
@@ -55,9 +55,10 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 38 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
 | 39 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
 | 40 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
-| 41 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
-| 42 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
-| 43 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
-| 44 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
-| 45 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
+| 41 | [Generate Usernames](https://practice.geeksforgeeks.org/problems/new-registration-system--150419/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_GenerateUsernames.py) |
+| 42 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
+| 43 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
+| 44 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
+| 45 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
+| 46 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
 <!-- COMMITDSA_END -->
