@@ -7,9 +7,9 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 | Platform | Total Solved | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- |
-| LeetCode | 41 | 12 | 27 | 2 |
+| LeetCode | 42 | 12 | 28 | 2 |
 | GeeksforGeeks | 7 | 5 | 2 | 0 |
-| **Total** | **48** | **17** | **29** | **2** |
+| **Total** | **49** | **17** | **30** | **2** |
 
 ## Solved Problems
 
@@ -39,28 +39,29 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 22 | [3551. Minimum Swaps to Sort by Digit Sum](https://leetcode.com/problems/minimum-swaps-to-sort-by-digit-sum/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3551_MinimumSwapsToSortByDigitSum.py) |
 | 23 | [3619. Count Islands With Total Value Divisible by K](https://leetcode.com/problems/count-islands-with-total-value-divisible-by-k/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3619_CountIslandsWithTotalValueDivisibleByK.py) |
 | 24 | [3644. Maximum K to Sort a Permutation](https://leetcode.com/problems/maximum-k-to-sort-a-permutation/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3644_MaximumKToSortAPermutation.py) |
-| 25 | [3723. Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3723_MaximizeSumOfSquaresOfDigits.py) |
-| 26 | [3727. Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3727_MaximumAlternatingSumOfSquares.py) |
-| 27 | [3863. Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3863_MinimumOperationsToSortAString.py) |
-| 28 | [3882. Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3882_MinimumXORPathInAGrid.py) |
-| 29 | [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3942_MinimumOperationsToSortAPermutation.py) |
-| 30 | [3970. Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3970_ShortestPathWithAtMostKConsecutiveIdenticalCharacters.py) |
-| 31 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/453_MinimumMovesToEqualArrayElements.py) |
-| 32 | [462. Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/462_MinimumMovesToEqualArrayElementsII.py) |
-| 33 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/48_RotateImage.py) |
-| 34 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/5_LongestPalindromicSubstring.py) |
-| 35 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/57_InsertInterval.py) |
-| 36 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/678_ValidParenthesisString.py) |
-| 37 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/739_DailyTemperatures.py) |
-| 38 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
-| 39 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
-| 40 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
-| 41 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
-| 42 | [Count Group Occurrences](https://practice.geeksforgeeks.org/problems/count-the-characters1821/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_CountGroupOccurrences.py) |
-| 43 | [Generate Usernames](https://practice.geeksforgeeks.org/problems/new-registration-system--150419/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_GenerateUsernames.py) |
-| 44 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
-| 45 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
-| 46 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
-| 47 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
-| 48 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
+| 25 | [3693. Climbing Stairs II](https://leetcode.com/problems/climbing-stairs-ii/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3693_ClimbingStairsII.py) |
+| 26 | [3723. Maximize Sum of Squares of Digits](https://leetcode.com/problems/maximize-sum-of-squares-of-digits/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3723_MaximizeSumOfSquaresOfDigits.py) |
+| 27 | [3727. Maximum Alternating Sum of Squares](https://leetcode.com/problems/maximum-alternating-sum-of-squares/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3727_MaximumAlternatingSumOfSquares.py) |
+| 28 | [3863. Minimum Operations to Sort a String](https://leetcode.com/problems/minimum-operations-to-sort-a-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3863_MinimumOperationsToSortAString.py) |
+| 29 | [3882. Minimum XOR Path in a Grid](https://leetcode.com/problems/minimum-xor-path-in-a-grid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3882_MinimumXORPathInAGrid.py) |
+| 30 | [3942. Minimum Operations to Sort a Permutation](https://leetcode.com/problems/minimum-operations-to-sort-a-permutation/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3942_MinimumOperationsToSortAPermutation.py) |
+| 31 | [3970. Shortest Path With At Most K Consecutive Identical Characters](https://leetcode.com/problems/shortest-path-with-at-most-k-consecutive-identical-characters/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/3970_ShortestPathWithAtMostKConsecutiveIdenticalCharacters.py) |
+| 32 | [453. Minimum Moves to Equal Array Elements](https://leetcode.com/problems/minimum-moves-to-equal-array-elements/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/453_MinimumMovesToEqualArrayElements.py) |
+| 33 | [462. Minimum Moves to Equal Array Elements II](https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/462_MinimumMovesToEqualArrayElementsII.py) |
+| 34 | [48. Rotate Image](https://leetcode.com/problems/rotate-image/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/48_RotateImage.py) |
+| 35 | [5. Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/5_LongestPalindromicSubstring.py) |
+| 36 | [57. Insert Interval](https://leetcode.com/problems/insert-interval/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/57_InsertInterval.py) |
+| 37 | [678. Valid Parenthesis String](https://leetcode.com/problems/valid-parenthesis-string/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/678_ValidParenthesisString.py) |
+| 38 | [739. Daily Temperatures](https://leetcode.com/problems/daily-temperatures/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/739_DailyTemperatures.py) |
+| 39 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
+| 40 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
+| 41 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
+| 42 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
+| 43 | [Count Group Occurrences](https://practice.geeksforgeeks.org/problems/count-the-characters1821/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_CountGroupOccurrences.py) |
+| 44 | [Generate Usernames](https://practice.geeksforgeeks.org/problems/new-registration-system--150419/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_GenerateUsernames.py) |
+| 45 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
+| 46 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
+| 47 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
+| 48 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
+| 49 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
 <!-- COMMITDSA_END -->
