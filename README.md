@@ -7,9 +7,9 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 
 | Platform | Total Solved | Easy | Medium | Hard |
 | --- | --- | --- | --- | --- |
-| LeetCode | 48 | 15 | 31 | 2 |
+| LeetCode | 49 | 15 | 31 | 3 |
 | GeeksforGeeks | 8 | 6 | 2 | 0 |
-| **Total** | **56** | **21** | **33** | **2** |
+| **Total** | **57** | **21** | **33** | **3** |
 
 ## Solved Problems
 
@@ -62,13 +62,14 @@ Welcome to my DSA solutions portfolio! This repository contains my solved proble
 | 45 | [856. Score of Parentheses](https://leetcode.com/problems/score-of-parentheses/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/856_ScoreOfParentheses.py) |
 | 46 | [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/) | LeetCode | Medium | PYTHON3 | [Code](./LeetCode/Medium/921_MinimumAddToMakeParenthesesValid.py) |
 | 47 | [301. Remove Invalid Parentheses](https://leetcode.com/problems/remove-invalid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/301_RemoveInvalidParentheses.py) |
-| 48 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
-| 49 | [At Least K Occurrences](https://practice.geeksforgeeks.org/problems/first-element-to-occur-k-times5150/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_AtLeastKOccurrences.py) |
-| 50 | [Count Group Occurrences](https://practice.geeksforgeeks.org/problems/count-the-characters1821/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_CountGroupOccurrences.py) |
-| 51 | [Generate Usernames](https://practice.geeksforgeeks.org/problems/new-registration-system--150419/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_GenerateUsernames.py) |
-| 52 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
-| 53 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
-| 54 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
-| 55 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
-| 56 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
+| 48 | [3041. Maximize Consecutive Elements in an Array After Modification](https://leetcode.com/problems/maximize-consecutive-elements-in-an-array-after-modification/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/3041_MaximizeConsecutiveElementsInAnArrayAfterModification.py) |
+| 49 | [32. Longest Valid Parentheses](https://leetcode.com/problems/longest-valid-parentheses/) | LeetCode | Hard | PYTHON3 | [Code](./LeetCode/Hard/32_LongestValidParentheses.py) |
+| 50 | [At Least K Occurrences](https://practice.geeksforgeeks.org/problems/first-element-to-occur-k-times5150/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_AtLeastKOccurrences.py) |
+| 51 | [Count Group Occurrences](https://practice.geeksforgeeks.org/problems/count-the-characters1821/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_CountGroupOccurrences.py) |
+| 52 | [Generate Usernames](https://practice.geeksforgeeks.org/problems/new-registration-system--150419/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_GenerateUsernames.py) |
+| 53 | [Maximum Packages within Time](https://practice.geeksforgeeks.org/problems/bird-and-maximum-fruit-gathering0509/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MaximumPackagesWithinTime.py) |
+| 54 | [Meeting Rooms](https://practice.geeksforgeeks.org/problems/attend-all-meetings/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_MeetingRooms.py) |
+| 55 | [Product Array Puzzle](https://practice.geeksforgeeks.org/problems/product-array-puzzle4525/1) | GeeksforGeeks | Easy | PYTHON | [Code](./GFG/Easy/0_ProductArrayPuzzle.py) |
+| 56 | [Kadane's Algorithm](https://practice.geeksforgeeks.org/problems/kadanes-algorithm-1587115620/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_KadanesAlgorithm.py) |
+| 57 | [Meeting Rooms II](https://practice.geeksforgeeks.org/problems/attend-all-meetings-ii/1) | GeeksforGeeks | Medium | PYTHON | [Code](./GFG/Medium/0_MeetingRoomsII.py) |
 <!-- COMMITDSA_END -->
