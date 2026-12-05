@@ -7,7 +7,7 @@ Automatically updated by [CommitDSA](https://github.com/aprshubh/CommitDSA).
 
 | Platform | Total Solved | Easy | Medium | Hard | Basic/School | Rank / Score |
 | --- | --- | --- | --- | --- | --- | --- |
-| [LeetCode](https://leetcode.com/u/Sanjana_R/) | 473 | 193 | 241 | 39 | - | #246,872 |
+| [LeetCode](https://leetcode.com/u/Sanjana_R/) | 474 | 193 | 242 | 39 | - | #246,015 |
 | [GeeksforGeeks](https://www.geeksforgeeks.org/profile/sanjana13120) | 219 | 75 | 99 | 8 | 37 | Score: 619 |
-| **Total** | **692** | **268** | **340** | **47** | **37** | - |
+| **Total** | **693** | **268** | **341** | **47** | **37** | - |
 <!-- COMMITDSA_END -->
