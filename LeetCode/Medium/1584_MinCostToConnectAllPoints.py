@@ -61,7 +61,7 @@ goal - Return the minimum cost to make all points connected. All points are conn
 
 Approach: Kruskal 
 since connect all vertices, no cycle
-tc: O(n²) + O(n²logn) + O(n² . α(n)) ~ O(n²)
+tc: O(n²) + O(n²logn) + O(n² . α(n)) ~ O(n²logn)
 sc: O(n²)
 
 build adj list with manhattan dist
